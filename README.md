@@ -206,7 +206,7 @@ Software Engineer with **2+ years** of hands-on experience in cross-platform (**
 ## 🎓 Education & Certifications
 
 **Education**
-- **Nusantara University** — Information Systems (2025 - Present)
+- **Universitas Nusantara** — Information Systems (2025 - Present)
 - **SMK Negeri 40 Jakarta** — Software Engineering (2022 – 2025)
 
 **Certifications** (selected)
@@ -235,7 +235,7 @@ Software Engineer with **2+ years** of hands-on experience in cross-platform (**
 
 <p align="center">
   <a href="https://www.linkedin.com/in/arfamuhammadfadhillah/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:work.arfamuhammadfadhillah@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="mailto:arfamuhammad.dev@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://www.instagram.com/arfaamhmmd__"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
   <a href="https://web-portofolio-arfa.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0B57D0?style=for-the-badge&logo=vercel&logoColor=white" /></a>
 </p>
